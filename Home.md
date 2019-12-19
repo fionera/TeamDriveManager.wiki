@@ -63,7 +63,8 @@ Few things about Team Drive Manager
 	- project - List al projects
 	- serviceaccount - List all service accounts 
 
-#### Create 100 service accounts, project ID must be unique, non-existent and must consist of alphanumeric characters:
+#### Creating service accounts with TeamDriveManger
+Creates 100 service accounts, project ID must be unique, non-existent and must consist of alphanumeric characters:
 ```shell=bash
 TeamDriveManager --config /path/to/initial/config.json --concurrency 5 combinations project_accounts_keys new-project-name-xxx
 ```
