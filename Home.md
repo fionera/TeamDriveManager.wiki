@@ -40,6 +40,29 @@ Few things about Team Drive Manager
 
 ### Terminal:
 
+#### What can TeamDriveManager do?
+- assign
+	- group - Assign all users from the config to the corresponding TeamDrives by using Groups
+	- address - Assign an address to a specified teamdrive
+	- serviceaccount - Assign all ServiceAccounts from the projects defined in the config to the configured Group
+- combinations
+	- project_accounts_keys - Creates a project, creates and fills it with 100 accounts and provides the keys for it
+- create
+	- teamdrive - Create a Teamdrive
+	- project - Create a project
+	- serviceaccount - Create a service account
+	- group - Create a group
+- delete
+	- project - Delete selected projects
+	- serviceaccount - Delete all service accounts from a project
+- generate
+	- rclone - Generate an rclone config
+- list
+	- teamdrive - List all Teamdrives
+	- group - List all groups
+	- project - List al projects
+	- serviceaccount - List all service accounts 
+
 #### Create 100 service accounts, project ID must be unique, non-existent and must consist of alphanumeric characters:
 ```shell=bash
 TeamDriveManager --config /path/to/initial/config.json --concurrency 5 combinations project_accounts_keys new-project-name-xxx
