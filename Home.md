@@ -66,12 +66,17 @@ Few things about Team Drive Manager
 #### Creating service accounts with TeamDriveManger
 Creates 100 service accounts, project ID must be unique, non-existent and must consist of alphanumeric characters:
 ```shell=bash
-TeamDriveManager --config /path/to/initial/config.json --concurrency 5 combinations project_accounts_keys new-project-name-xxx
+TeamDriveManager --concurrency 5 combinations project_accounts_keys new-project-name-xxx
 ```
 
 #### Create Team Drive (aka Shared Drive)
 ```shell=bash
 TeamDriveManager create teamdrive "teamdrive-name"
+```
+
+#### Regenerate Service Account keys
+```shell=bash
+TeamDriveManager combinations regenerate_keys 
 ```
 
 ## Configuration file structure
