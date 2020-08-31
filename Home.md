@@ -40,6 +40,8 @@ Few things about Team Drive Manager
 
 ### Terminal:
 
+# All commands and their usage is described within the program, just use `--help` flag
+
 #### What can TeamDriveManager do?
 - assign
 	- group - Assign all users from the config to the corresponding TeamDrives by using Groups
@@ -47,6 +49,7 @@ Few things about Team Drive Manager
 	- serviceaccount - Assign all ServiceAccounts from the projects defined in the config to the configured Group
 - combinations
 	- project_accounts_keys - Creates a project, creates and fills it with 100 accounts and provides the keys for it
+    - regenerate_keys - Re-creates service accounts for a project
 - create
 	- teamdrive - Create a Teamdrive
 	- project - Create a project
